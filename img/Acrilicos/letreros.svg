@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Letrero personalizado en acrílico</title>
+  <desc id="desc">Letrero moderno de acrílico para un negocio, con letras decorativas y soportes metálicos.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e3f4ed"/><stop offset="1" stop-color="#e8eef9"/></linearGradient>
+    <linearGradient id="sign" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".94"/><stop offset="1" stop-color="#d9f2e7" stop-opacity=".72"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.3" width="1.4" height="1.6"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#123d66" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <path d="M0 315h640" stroke="#fff" stroke-width="3" opacity=".55"/>
+  <circle cx="320" cy="195" r="155" fill="#fff" opacity=".26"/>
+  <g filter="url(#shadow)" transform="rotate(-3 320 194)">
+    <rect x="105" y="103" width="430" height="191" rx="20" fill="url(#sign)" stroke="#fff" stroke-width="9"/>
+    <rect x="120" y="118" width="400" height="161" rx="13" fill="none" stroke="#159b72" stroke-opacity=".45" stroke-width="3"/>
+    <circle cx="137" cy="135" r="6" fill="#94a3b8"/>
+    <circle cx="503" cy="135" r="6" fill="#94a3b8"/>
+    <circle cx="137" cy="262" r="6" fill="#94a3b8"/>
+    <circle cx="503" cy="262" r="6" fill="#94a3b8"/>
+    <path d="M190 151h98" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <text x="320" y="205" text-anchor="middle" fill="#123d66" font-family="Arial,sans-serif" font-size="41" font-weight="800" letter-spacing="4">FREYES</text>
+    <path d="M213 220h214" stroke="#159b72" stroke-width="4" stroke-linecap="round"/>
+    <text x="320" y="251" text-anchor="middle" fill="#0e7657" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">TU IDEA, EN ACRÍLICO</text>
+  </g>
+  <path d="M269 296v31m102-31v31" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M241 330h158" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+</svg>

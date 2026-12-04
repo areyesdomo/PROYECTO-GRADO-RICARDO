@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Polo personalizado</title>
+  <desc id="desc">Polo verde con cuello, botones y un pequeño bordado personalizado.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e4f6f0"/><stop offset="1" stop-color="#eaf0fb"/></linearGradient>
+    <linearGradient id="shirt" x2="1" y2="1"><stop stop-color="#159b72"/><stop offset="1" stop-color="#0e7657"/></linearGradient>
+    <filter id="shadow" x="-.25" y="-.2" width="1.5" height="1.5"><feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#123d66" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="320" cy="199" r="155" fill="#fff" opacity=".34"/>
+  <g filter="url(#shadow)" transform="rotate(-3 320 205)">
+    <path d="m244 94-71 28-45 83 63 30 22-33v121a15 15 0 0 0 15 15h184a15 15 0 0 0 15-15V202l22 33 63-30-45-83-71-28-39 39h-74z" fill="url(#shirt)" stroke="#0e7657" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m244 94 43 39 33 76 33-76 43-39-37-15-39 39-39-39z" fill="#f3fbf7" stroke="#d4e8df" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m287 133 33 76 33-76-18-14h-30z" fill="#d9f2e7" stroke="#c3e3d6" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M320 209v90" stroke="#0b6248" stroke-width="3" opacity=".55"/>
+    <circle cx="327" cy="229" r="3.5" fill="#f3fbf7"/>
+    <circle cx="327" cy="249" r="3.5" fill="#f3fbf7"/>
+    <path d="M363 220h48v40h-48z" fill="#0e7657" stroke="#48bd91" stroke-width="2"/>
+    <path d="M373 232h28m-28 8h20m-20 8h24" stroke="#d9f2e7" stroke-width="3" stroke-linecap="round"/>
+    <path d="m182 196 23 11m253-11-23 11M218 326h204" fill="none" stroke="#48bd91" stroke-width="3" opacity=".7"/>
+  </g>
+  <path d="M111 305c33-15 58-15 84-3m330-206c21-9 42-8 61 2" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+</svg>
